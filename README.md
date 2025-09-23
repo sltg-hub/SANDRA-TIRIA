@@ -33,4 +33,4 @@ Seguir desarrollando mis habilidades en **programación** y **tecnologías de la
 - ✉️ **Correo**: *sltiriau.2025@gmail.com*  
 ---
 
-⭐ _Gracias por visitar mi repositorio. ¡Bienvenido a mi mundo tecnológico!_RIA
+⭐ Gracias por visitar mi repositorio. ¡Bienvenido a mi mundo tecnológico!⭐⭐
