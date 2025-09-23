@@ -1,4 +1,4 @@
-# SANDRA-TI# 👋 ¡Hola! Soy **Sandra Lucía Tiria**  
+#👋 ¡Hola! Soy **Sandra Lucia Tiria**  
 
 💻 **Amor por la tecnología y capacitarme constantemente**  
 A mis **32 años**, he explorado varias áreas de **sistemas** y me encanta seguir creciendo profesionalmente.  
@@ -30,9 +30,7 @@ Seguir desarrollando mis habilidades en **programación** y **tecnologías de la
 ---
 
 ## 📫 Cómo contactarme
-- ✉️ **Correo**: *(opcional: aquí tu correo profesional)*  
-- 💼 **LinkedIn**: *(opcional: tu perfil de LinkedIn)*  
-
+- ✉️ **Correo**: *sltiriau.2025@gmail.com*  
 ---
 
 ⭐ _Gracias por visitar mi repositorio. ¡Bienvenido a mi mundo tecnológico!_RIA
